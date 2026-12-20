@@ -88,7 +88,7 @@ flowchart LR
 ## 🗺️ Roadmap
 
 - [x] Conta AWS segura, alertas de custo e ambiente de desenvolvimento
-- [ ] Repositório, Codespaces e estrutura do projeto
+- [x] Repositório, Codespaces e estrutura do projeto
 - [ ] Bootstrap: state remoto e OIDC entre GitHub e AWS
 - [ ] Data lake com Terraform (S3, Glue Catalog, Athena com limite de custo)
 - [ ] CI/CD: plan em PR, apply com aprovação
